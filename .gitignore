@@ -1,0 +1,16 @@
+*.csv
+*.json
+.env
+*.venv
+uv.lock
+src/baseline_rag/dataset.json
+src/baseline_rag/chroma_db
+.~lock.output.csv#
+chroma_db
+embedding_chromadb.zip
+data/*
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.txt
